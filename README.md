@@ -43,4 +43,4 @@ as packaged in the [fer](https://github.com/justinshenk/fer) library (MIT Licens
 Images are processed in memory and are not stored by the web app.
 
 ---
-Built by **Rimas Abdulrhman**, Data Analyst · [GitHub](https://github.com/pro931)
+Built by **Rimas Abdulrhman**, Data Analyst · [GitHub](https://github.com/RimasADev)
